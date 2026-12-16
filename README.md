@@ -19,6 +19,7 @@ Security researcher at [@vulncheck](https://github.com/vulncheck), "officially" 
 - [One Recovery Code, Two Shells in Control Web Panel](https://www.vulncheck.com/blog/control-web-panel-recovery-code-rce)
 - [Easy File Uploader for Joomla: It's Right There in the Name](https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce)
 - [Pass the Hash: Unauthenticated Root on the Xiaomi Mi Router 3 Family](https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root)
+- [ICTBroadcast: A Callback With No Caller ID](https://www.vulncheck.com/blog/ictbroadcast-response-php-unauthenticated-sql-injection)
 
 Had other options 🕵️, picked the one where my life is still mine.
 
