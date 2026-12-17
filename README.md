@@ -20,6 +20,7 @@ Security researcher at [@vulncheck](https://github.com/vulncheck), "officially" 
 - [Easy File Uploader for Joomla: It's Right There in the Name](https://www.vulncheck.com/blog/easy-file-uploader-unauthenticated-upload-to-rce)
 - [Pass the Hash: Unauthenticated Root on the Xiaomi Mi Router 3 Family](https://www.vulncheck.com/blog/xiaomi-mi-router-3-pass-the-hash-unauth-root)
 - [ICTBroadcast: A Callback With No Caller ID](https://www.vulncheck.com/blog/ictbroadcast-response-php-unauthenticated-sql-injection)
+- [Close Enough: Unauthenticated Root on the NETGEAR D6400](https://www.vulncheck.com/blog/netgear-d6400-soapaction-prefix-unauth-root)
 
 Had other options 🕵️, picked the one where my life is still mine.
 
